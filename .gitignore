@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.zip
+*.png
+*.mat
+*.pth
+*.pkl
+db.sqlite3
+models/
+results/
+media/
+images/
